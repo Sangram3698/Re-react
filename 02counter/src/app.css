@@ -1,0 +1,72 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Center everything */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Main heading */
+.fhead {
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Counter value */
+.shead {
+  font-size: 1.8rem;
+  color: #f1f1f1;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Button wrapper */
+.btn-group {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Common button styles */
+button {
+  width: 60px;
+  height: 60px;
+  font-size: 2rem;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Increment button */
+.incbut {
+  background-color: #4caf50;
+  color: white;
+}
+
+.incbut:hover {
+  background-color: #43a047;
+  transform: scale(1.1);
+}
+
+/* Decrement button */
+.decbut {
+  background-color: #f44336;
+  color: white;
+}
+
+.decbut:hover {
+  background-color: #e53935;
+  transform: scale(1.1);
+}
